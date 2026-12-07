@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prompt Progress 2027//Conference//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prompt-progress-2027@prompt-progress-conference.com
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271202
+SUMMARY:Prompt Progress: Science Evaluation in the Age of AI
+LOCATION:Lübeck\, Germany
+DESCRIPTION:Conference in Lübeck. Welcome reception on 29 November\, conf
+ erence on 30 November and 1 December 2027. Programme and venue: https://pr
+ ompt-progress-conference.com/
+URL:https://prompt-progress-conference.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
