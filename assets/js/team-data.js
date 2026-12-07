@@ -23,15 +23,6 @@
 
 window.TEAM = [
   {
-    name: "Sören Krach",
-    role: "",
-    department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
-    description: "Sören is Professor of Social Neuroscience at the Department of Psychiatry, University of Lübeck (Germany). His research investigates how people form, maintain, and revise beliefs about themselves and the world. He is also the founder of the Open Science Initiative Lübeck, where he takes a metascientific perspective on how structural barriers in academia emerge, shape academic discourse and keep it going. Together with the Stiftung Innovation in der Hochschullehre (Foundation for Innovation in Higher Education Teaching), he develops new models for allocating research funding, including a lottery-first approach.",
-    photo: "assets/img/sören.jpg",
-    photoPosition: "center 30%",
-    website: "https://social-neuroscience-luebeck.com/"
-  },
-  {
     name: "Finn Lübber",
     role: "",
     department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
@@ -48,6 +39,15 @@ window.TEAM = [
     photo: "assets/img/thomas.jpg",
     photoPosition: "center 30%",
     website: "https://www.inb.uni-luebeck.de/en/institute-of-neuro-and-biocomputing"
+  },
+  {
+    name: "Sören Krach",
+    role: "",
+    department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
+    description: "Sören is Professor of Social Neuroscience at the Department of Psychiatry, University of Lübeck (Germany). His research investigates how people form, maintain, and revise beliefs about themselves and the world. He is also the founder of the Open Science Initiative Lübeck, where he takes a metascientific perspective on how structural barriers in academia emerge, shape academic discourse and keep it going. Together with the Stiftung Innovation in der Hochschullehre (Foundation for Innovation in Higher Education Teaching), he develops new models for allocating research funding, including a lottery-first approach.",
+    photo: "assets/img/sören.jpg",
+    photoPosition: "center 30%",
+    website: "https://social-neuroscience-luebeck.com/"
   },
   {
     name: "Johanna Schulz",
