@@ -331,3 +331,8 @@ body{padding-top:64px}
 .nav .soon em{margin-left:4px}
 .nav-wide ul{flex-wrap:nowrap}
 @media (max-width:1240px){ .nav-wide{display:none} .nav-narrow{display:block} }
+
+.txt .dept {
+  font-size: calc(1em - 2pt);
+  color: #777;
+}

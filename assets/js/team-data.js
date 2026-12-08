@@ -32,15 +32,6 @@ window.TEAM = [
     website: "https://osi-luebeck.de/"
   },
   {
-    name: "Thomas Martinetz",
-    role: "",
-    department: "Institute for Neuro- and Bioinformatics, University of Luebeck",
-    description: "Thomas is Professor and Director of the Institute for Neuro- and Bioinformatics at the University of Lübeck, and since 2020 he has chaired the Center for Artificial Intelligence Lübeck (ZKIL). A physicist and neuroinformatician, he co-developed the \"neural gas\" algorithm (Martinetz et al., 1993) and works on biologically inspired machine learning and AI. He has served in several university leadership roles, including Vice-President for Research and Chair of the Academic Senate.",
-    photo: "assets/img/thomas.jpg",
-    photoPosition: "center 30%",
-    website: "https://www.inb.uni-luebeck.de/en/institute-of-neuro-and-biocomputing"
-  },
-  {
     name: "Sören Krach",
     role: "",
     department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
@@ -53,9 +44,18 @@ window.TEAM = [
     name: "Johanna Schulz",
     role: "",
     department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
-    description: "",
+    description: "Johanna holds Master's degrees in Liberal Studies, Management, and Psychology and supports conference organization and funding line evaluations in part time.",
     photo: "assets/img/johanna.jpg",
     photoPosition: "center 30%",
-    website: ""
+    website: "https://www.linkedin.com/in/johanna-christine-schulz-024869174/"
+  },
+  {
+    name: "Thomas Martinetz",
+    role: "",
+    department: "Institute for Neuro- and Bioinformatics, University of Luebeck",
+    description: "Thomas is Professor and Director of the Institute for Neuro- and Bioinformatics at the University of Lübeck, and since 2020 he has chaired the Center for Artificial Intelligence Lübeck (ZKIL). A physicist and neuroinformatician, he co-developed the \"neural gas\" algorithm (Martinetz et al., 1993) and works on biologically inspired machine learning and AI. He has served in several university leadership roles, including Vice-President for Research and Chair of the Academic Senate.",
+    photo: "assets/img/thomas.jpg",
+    photoPosition: "center 30%",
+    website: "https://www.inb.uni-luebeck.de/en/institute-of-neuro-and-biocomputing"
   },
 ];
