@@ -63,8 +63,8 @@ window.TEAM = [
     role: "",
     department: "Institute for Neuro- and Bioinformatics, University of Luebeck",
     description: "Thomas is Professor and Director of the Institute for Neuro- and Bioinformatics at the University of Lübeck, and since 2020 he has chaired the Center for Artificial Intelligence Lübeck (ZKIL). A physicist and neuroinformatician, he co-developed the \"neural gas\" algorithm (Martinetz et al., 1993) and works on biologically inspired machine learning and AI. He has served in several university leadership roles, including Vice-President for Research and Chair of the Academic Senate.",
-    photo: "assets/img/thomas.jpg",
-    photoPosition: "center 30%",
+    photo: "assets/img/thomas3.jpg",
+    photoPosition: "center 15%",
     website: "https://www.inb.uni-luebeck.de/en/institute-of-neuro-and-biocomputing"
   },
 ];
