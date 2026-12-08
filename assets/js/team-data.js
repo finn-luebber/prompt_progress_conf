@@ -41,13 +41,22 @@ window.TEAM = [
     website: "https://social-neuroscience-luebeck.com/"
   },
   {
+    name: "Frieder Paulus",
+    role: "",
+    department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
+    description: "Frieder is a professor for Computational Psychiatry at the Department of Psychiatry and Psychotherapy at the University of Lübeck. He studied psychology and conducted fMRI studies during his PhD. Several failed attempts to replicate prominent findings of this time led to an increasing interest in how research is done.",
+    photo: "assets/img/frieder.jpeg",
+    photoPosition: "center 30%",
+    website: "https://computational-psychiatry-luebeck.com/"
+  },
+  {
     name: "Johanna Schulz",
     role: "",
     department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
     description: "Johanna holds Master's degrees in Liberal Studies, Management, and Psychology and supports conference organization and funding line evaluations in part time.",
     photo: "assets/img/johanna.jpg",
     photoPosition: "center 30%",
-    website: "https://www.linkedin.com/in/johanna-christine-schulz-024869174/"
+    website: ""
   },
   {
     name: "Thomas Martinetz",
