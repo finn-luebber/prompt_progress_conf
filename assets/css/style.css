@@ -336,3 +336,23 @@ body{padding-top:64px}
   font-size: calc(1em - 2pt);
   color: #777;
 }
+
+/* v9: team – profile cards, two per row, equal height per row.
+   Header: round photo with name, role, department and website link beside it; description below. */
+.team{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.person{display:flex;flex-direction:column;padding:24px 26px 22px}
+.person .head{display:flex;align-items:center;gap:24px}
+.person .pic,.person img.pic{flex:0 0 170px;width:170px;height:170px;aspect-ratio:1/1;border-radius:50%;
+  box-shadow:0 4px 14px rgba(40,30,20,.16)}
+.person .txt{padding:0;min-width:0}
+.person h3{font-size:23px}
+.person .role{margin:4px 0 6px}
+.person .more{margin-top:8px}
+.person .desc{margin-top:18px}
+@media (max-width:860px){ .team{grid-template-columns:1fr} }
+@media (max-width:480px){
+  .person{padding:18px 16px}
+  .person .head{gap:16px}
+  .person .pic,.person img.pic{flex-basis:110px;width:110px;height:110px}
+  .person h3{font-size:20px}
+}
