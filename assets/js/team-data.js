@@ -35,7 +35,7 @@ window.TEAM = [
     name: "Sören Krach",
     role: "",
     department: "Social Neuroscience Lab, Department of Psychiatry and Psychotherapy, University of Luebeck",
-    description: "Sören is Professor of Social Neuroscience at the Department of Psychiatry, University of Lübeck (Germany). His research investigates how people form, maintain, and revise beliefs about themselves and the world. He is also the founder of the Open Science Initiative Lübeck, where he takes a metascientific perspective on how structural barriers in academia emerge, shape academic discourse and keep it going. Together with the Stiftung Innovation in der Hochschullehre (Foundation for Innovation in Higher Education Teaching), he develops new models for allocating research funding, including a lottery-first approach.",
+    description: "Sören is Professor of Social Neuroscience at the Department of Psychiatry, University of Lübeck (Germany). His research investigates how people form, maintain, and revise beliefs about themselves and the world. Together with the Stiftung Innovation in der Hochschullehre (Foundation for Innovation in Higher Education Teaching), he develops new models for allocating research funding, including a lottery-first approach.",
     photo: "assets/img/sören.jpg",
     photoPosition: "center 30%",
     website: "https://social-neuroscience-luebeck.com/"
@@ -62,7 +62,7 @@ window.TEAM = [
     name: "Thomas Martinetz",
     role: "",
     department: "Institute for Neuro- and Bioinformatics, University of Luebeck",
-    description: "Thomas is Professor and Director of the Institute for Neuro- and Bioinformatics at the University of Lübeck, and since 2020 he has chaired the Center for Artificial Intelligence Lübeck (ZKIL). A physicist and neuroinformatician, he co-developed the \"neural gas\" algorithm (Martinetz et al., 1993) and works on biologically inspired machine learning and AI. He has served in several university leadership roles, including Vice-President for Research and Chair of the Academic Senate.",
+    description: "Thomas is Professor and Director of the Institute for Neuro- and Bioinformatics at the University of Lübeck, and since 2020 until 2025 he chaired the Center for Artificial Intelligence Lübeck (ZKIL). A physicist and neuroinformatician, he developed the \"neural gas\" algorithm (Martinetz et al., 1993) and works on biologically inspired machine learning and AI. He has served in several university leadership roles, including Vice-President for Research and Chair of the Academic Senate.",
     photo: "assets/img/thomas3.jpg",
     photoPosition: "center 15%",
     website: "https://www.inb.uni-luebeck.de/en/institute-of-neuro-and-biocomputing"
