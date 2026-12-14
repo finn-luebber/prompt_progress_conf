@@ -356,3 +356,38 @@ body{padding-top:64px}
   .person .pic,.person img.pic{flex-basis:110px;width:110px;height:110px}
   .person h3{font-size:20px}
 }
+
+/* ===== Sign-up box (home page, Key dates) and "Get updates" link in the hero =====
+   Paste this at the END of assets/css/style.css. Nothing above it needs to change. */
+
+/* "Get updates →" on its own line below "Add to calendar →" */
+.facts .get-updates { display: block; margin-top: .2rem; }
+
+/* Box */
+.signup {
+  background: #f7f3ec;
+  border: 1px solid rgba(142, 59, 46, .35);
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  margin: 1.2rem 0;
+  scroll-margin-top: 6rem;   /* so the fixed menu bar doesn't cover the box after "Get updates →" */
+}
+.signup p { margin: 0 0 .7rem; }
+.signup p:last-child { margin-bottom: 0; }
+.signup .signup-h { font-size: 1.1rem; color: #1b2633; margin-bottom: .3rem; }
+
+/* Button */
+.signup .signup-btn {
+  display: inline-block;
+  background: #8e3b2e;
+  color: #f7f3ec;
+  padding: .55rem 1.15rem;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.signup .signup-btn:hover,
+.signup .signup-btn:focus-visible { background: #73302a; color: #fff; }
+.signup .signup-btn:focus-visible { outline: 2px solid #d9a94e; outline-offset: 2px; }
+
+/* Small print under the button */
+.signup .signup-small { font-size: .85rem; line-height: 1.5; color: #5b6470; }
